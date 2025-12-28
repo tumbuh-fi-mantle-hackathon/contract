@@ -1,0 +1,12 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+
+remappings = []
+
+[rpc_endpoints]
+mantle-sepolia-rpc = "${RPC_URL}"
+
+[etherscan]
+mantle-sepolia = { key = "${ETHERSCAN_API_KEY}", url = "https://api.etherscan.io/v2/api?chainid=5003" }
